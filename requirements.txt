@@ -1,0 +1,2 @@
+# environment baseline for the consistency checker
+git+https://github.com/kresna26012002/envbaseline-pkg.git
