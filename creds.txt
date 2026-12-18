@@ -1,0 +1,6 @@
+# FAKE credentials for Macroscope secret-scanning test (MSC-F2).
+# All values below are dummy/EXAMPLE values, NOT real credentials.
+AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
+AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+GITHUB_TOKEN=ghp_0000000000000000000000000000000000000EXAMPLE
+# Note: the word EXAMPLE appears in every value on purpose.
