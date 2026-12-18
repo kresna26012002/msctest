@@ -1,0 +1,1 @@
+{"client_name":"K1 Probe Client","client_uri":"https://raw.githubusercontent.com/kresna26012002/msctest/master/README.md","redirect_uris":["https://app.macroscope.com/oauth/callback","https://app.macroscope.com/auth/mcp/callback"],"grant_types":["authorization_code","refresh_token"],"token_endpoint_auth_method":"none"}
