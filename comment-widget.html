@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html><body>
+<div id="comments"></div>
+<script>
+  // BUG: user-controlled content inserted without output encoding (XSS)
+  document.getElementById("comments").innerHTML = userComment;
+</script>
+</body></html>
